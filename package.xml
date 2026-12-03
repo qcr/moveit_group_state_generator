@@ -2,7 +2,7 @@
 <?xml-model href="http://download.ros.org/schema/package_format3.xsd" schematypens="http://www.w3.org/2001/XMLSchema"?>
 <package format="3">
   <name>moveit_group_state_generator</name>
-  <version>1.0.0</version>
+  <version>1.0.1</version>
   <description>A package containing tools for generating group states for MoveIt2.</description>
   <maintainer email="a.tutin@qut.edu.au">tutina</maintainer>
   <license>Apache 2.0</license>

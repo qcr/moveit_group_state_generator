@@ -46,9 +46,7 @@ class GroupStateGenerator(Node):
 
             if result.strip().lower() not in ['y', 'yes']:
                 self.get_logger().info('Exiting without writing...')
-                rclpy.try_shutdown()
-
-                return
+                exit(1)
 
         qos = QoSProfile(
             depth=1,
